@@ -1,0 +1,6 @@
+Source: https://github.com/cisagov/kev-data (public CISA data)
+Commit used: 94a835d12dc0693bb20eb910a117d5727c5b2591
+Snapshots read: 339
+Entries: 1814
+Flips Unknown->Known: 115
+Reversals Known->Unknown: 0
