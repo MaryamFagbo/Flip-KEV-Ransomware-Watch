@@ -1,6 +1,6 @@
 # Flip: can we see CISA's ransomware label changes coming?
 
-Hi, I'm Maryam Modupe Fagbo, a computer science student at Najran University. This is my final project for the machine learning workshop at my university. We worked in Google Colab with scikit-learn, and I built this project using what we were taught there.
+Hi, I'm Maryam Modupe Fagbo, a computer science student at Najran University. This is my project for the machine learning workshop at my university. We worked in Google Colab with scikit-learn, and I built this project using what we were taught there.
 
 - Demo video (5 min): https://drive.google.com/file/d/1K5nqvF-c5pgyWzA6zZHPrtlMujk3VdGP/view?usp=drive_link
 - Run the notebook in Colab: https://colab.research.google.com/drive/1tKXNSHxNXbYwt6LhRSxd15sY-LZo7FYz?usp=sharing
